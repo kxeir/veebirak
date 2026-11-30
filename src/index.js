@@ -1,20 +1,19 @@
 import { createApp } from 'vue';
-import { createWebHistory, createRouter } from 'vue-router';
+import { createMemoryHistory, createWebHashHistory, createWebHistory, createRouter } from 'vue-router';
+import './style.scss';
 
 import ToDo from './pages/todo.vue';
 import Modals from './pages/modals.vue';
 import Buttons from './pages/buttons.vue';
-import Messages from './pages/messages.vue';
 import ChuckNorris from './pages/ChuckNorris.vue';
-
-import './style.scss';
+import RickAndMorty from './pages/rickandmorty.vue';
 
 const routes = [
   { path: '/', component: ToDo, name: 'ToDo'},
   { path: '/modals', component: Modals, name: 'Modals'},
   { path: '/buttons', component: Buttons, name: 'Buttons'},
-  { path: '/messages', component: Messages, name: 'Messages'},
   { path: '/chuck', component: ChuckNorris, name: 'Chuck Norris'},
+  { path: '/rickandmorty', component: RickAndMorty, name: 'Rick And Morty'},
 ];
 
 export const router = createRouter({
